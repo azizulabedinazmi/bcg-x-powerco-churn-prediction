@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------
+# Data: provided by Forage for simulation use only, and too large
+# for git (price_data.csv alone is ~18 MB). See README > Data.
+# ---------------------------------------------------------------
+*.csv
+*.xlsx
+*.parquet
+
+# ---------------------------------------------------------------
+# Forage / BCG course materials: not my work, not redistributable
+# ---------------------------------------------------------------
+*Model Answer*
+Data Description.pdf
+Executive Summary Best Practices.pdf
+Executive Summary Template.pptx
+
+# Slide source: ~24 MB, almost entirely template media.
+# The deliverable is the exported PDF, which is committed.
+*.pptx
+
+# ---------------------------------------------------------------
+# Python / Jupyter
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# ---------------------------------------------------------------
+# Editors and OS
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
